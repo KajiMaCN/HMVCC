@@ -180,8 +180,6 @@ Main artifacts:
   - chance baseline,
   - mean curve and standard deviation visualization.
 
-Note: per-fold `train_val_log.csv` is intentionally not generated.
-
 ---
 
 ## 8. Reproducibility notes

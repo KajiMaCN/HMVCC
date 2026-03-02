@@ -157,8 +157,6 @@ outputs/run_YYYYMMDD_HHMMSS/
 - `roc_all_folds_and_mean.csv`、`pr_all_folds_and_mean.csv`：各折曲线与平均曲线；
 - `roc_curves_test.png`、`pr_curves_test.png`：包含各折、chance、均值与标准差信息的图像。
 
-说明：不再输出每折 `train_val_log.csv`。
-
 ---
 
 ## 8. 可复现性说明
